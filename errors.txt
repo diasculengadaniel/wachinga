@@ -1,0 +1,17 @@
+
+Documentação(Se é que assim podemos chamar essa coisa)
+
+Recursos Suportados:
+-Funções parametrizadas com varáveis locais;
+-Recursividade;
+-O comando if;
+-Os três principais laços de repetição;
+-Variáveis inteiras e caracters;
+-Variáveis globais;
+-Constantes Inteiras e caracteres;
+-Constantes Strings(implementação limitada);
+-O comando return, tanto com como sem valor;
+-Algumas funções da biblioteca padrão;
+-Operadores relacionais e lógicos;
+-Retorno inteiro de funções;
+-Comentários.
